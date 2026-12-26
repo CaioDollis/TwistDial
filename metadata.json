@@ -1,0 +1,6 @@
+{
+  "name": "TwistDial",
+  "description": "Rotate your phone or tablet screen orientation over any app with a fast two-finger twist gesture, free-floating Twist Puck, and quick angle controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

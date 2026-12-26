@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">TwistDial</string>
+    <string name="nav_control">Control</string>
+    <string name="nav_twist_pad">Twist Pad</string>
+    <string name="nav_settings">Settings</string>
+
+    <string name="angle_auto">Auto</string>
+    <string name="angle_auto_short">Auto</string>
+    <string name="angle_portrait_0">Portrait</string>
+    <string name="angle_landscape_90">Landscape L</string>
+    <string name="angle_portrait_180">Reverse P</string>
+    <string name="angle_landscape_270">Landscape R</string>
+
+    <string name="service_notification_channel_name">Rotation Controls</string>
+    <string name="service_notification_channel_desc">Persistent quick-angle buttons and Twist Overlay trigger</string>
+    <string name="service_notification_title">TwistDial active · %1$s</string>
+    <string name="service_notification_text_puck">Tap Twist to open the 2-finger gesture dial</string>
+    <string name="service_notification_text_snoozed">Puck snoozed · tap Show Puck or Twist anytime</string>
+    <string name="notification_action_twist">Twist</string>
+    <string name="notification_action_show_puck">Show</string>
+    <string name="notification_action_hide_puck">Snooze</string>
+    <string name="notification_action_stop">Stop</string>
+
+    <string name="qs_tile_label">TwistDial</string>
+    <string name="qs_tile_subtitle_active">Twist overlay</string>
+    <string name="qs_tile_subtitle_inactive">Tap to start</string>
+    <string name="qs_tile_subtitle_permission">Needs overlay</string>
+
+    <string name="special_use_fgs_subtype">User-started screen orientation lock and floating two-finger rotation gesture overlay</string>
+
+    <string name="cd_orientation_dial">Live screen orientation preview dial showing %1$s</string>
+    <string name="cd_twist_puck">Floating TwistDial puck. Tap to open two-finger rotate dial, drag to move, hold to snooze.</string>
+    <string name="cd_twist_canvas">Two-finger rotation gesture canvas. Place two fingers and twist to select orientation.</string>
+    <string name="cd_safe_placement_map">Interactive safe placement map showing back-swipe edge zones and floating puck position.</string>
+    <string name="cd_close_overlay">Close twist overlay</string>
+</resources>

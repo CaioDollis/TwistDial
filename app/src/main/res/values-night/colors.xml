@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="notif_bg">#121821</color>
+    <color name="notif_surface">#232F42</color>
+    <color name="notif_surface_active">#74AEFF</color>
+    <color name="notif_text_primary">#E8EEF7</color>
+    <color name="notif_text_secondary">#9BA8BC</color>
+    <color name="notif_text_on_active">#002668</color>
+    <color name="notif_accent">#74AEFF</color>
+</resources>
